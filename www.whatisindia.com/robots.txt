@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /guestbook/
+Sitemap:http://whatisindia.com/sitemap.xml
